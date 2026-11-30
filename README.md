@@ -176,13 +176,13 @@ every individual run's raw JSON/Markdown is kept under
 
 <!-- CI-BENCH-RESULTS:START -->
 
-### Results (2026-11-16_15-36-56 UTC, LLVM @ main)
+### Results (2026-11-30_19-04-53 UTC, LLVM @ main)
 
 | Runner | OS | Arch | CPU | Logical cores | RAM (GB) | Spawn x200 (s) | File x2000 (s) | Build (s) | lit wall (s) | lit P/F/Total |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| linux-x64 | Ubuntu 26.04.1 LTS | X64 | AMD EPYC 9V74 80-Core Processor | 4 | 15.6 | 0.22 | 0.89 | 2190.39 | 25.73 | 168/11/207 |
-| windows-arm64 | Microsoft Windows 11 Enterprise (10.0.26200) | Arm64 | Cobalt 100 | 4 | 16 | 2.95 | 2.4 | 1784.62 | 110.19 | 168/8/207 |
-| windows-x64 | Microsoft Windows Server 2025 Datacenter (10.0.26100) | X64 | AMD EPYC 9V74 80-Core Processor | 4 | 16 | 1.23 | 1.57 | 1670.52 | 48.15 | 167/11/207 |
+| linux-x64 | Ubuntu 26.04.1 LTS | X64 | AMD EPYC 9V74 80-Core Processor | 4 | 15.6 | 0.17 | 0.86 | 1844.58 | 25.02 | 168/11/207 |
+| windows-arm64 | Microsoft Windows 11 Enterprise (10.0.26200) | Arm64 | Cobalt 100 | 4 | 16 | 3.23 | 2.28 | 1804.57 | 106.16 | 168/8/207 |
+| windows-x64 | Microsoft Windows Server 2025 Datacenter (10.0.26100) | X64 | AMD EPYC 9V45 96-Core Processor | 4 | 16 | 1.06 | 1.28 | 1562.92 | 41.78 | 167/11/207 |
 
 Full history: [`results/CI-RESULTS.md`](results/CI-RESULTS.md) and [`results/ci-runs/`](results/ci-runs/).
 
