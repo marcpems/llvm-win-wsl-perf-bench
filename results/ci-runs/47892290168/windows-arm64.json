@@ -1,0 +1,43 @@
+{
+  "Timestamp": "2026-12-07_11-13-07",
+  "Commit": "main",
+  "RunnerLabel": "windows-arm64",
+  "MachineSpec": {
+    "Os": "Windows",
+    "OsVersion": "Microsoft Windows 11 Enterprise (10.0.26200)",
+    "Architecture": "Arm64",
+    "CpuModel": "Cobalt 100",
+    "PhysicalCores": 4,
+    "LogicalCores": 4,
+    "MemoryGB": 16.0,
+    "FreeDiskGB": 219.9,
+    "RunnerName": "GitHub Actions 1000002404",
+    "RunnerLabel": "windows-arm64",
+    "GithubRunId": "47892290168"
+  },
+  "Microbench": {
+    "SpawnIterations": 200,
+    "SpawnSeconds": 2.6,
+    "FileIterations": 2000,
+    "FileSeconds": 2.37
+  },
+  "Build": {
+    "Targets": [
+      "llvm-reduce",
+      "FileCheck",
+      "count",
+      "not",
+      "split-file",
+      "llvm-config"
+    ],
+    "Jobs": 4,
+    "BuildSeconds": 1646.42
+  },
+  "Lit": {
+    "Suite": "LLVM::tools/llvm-reduce",
+    "WallSeconds": 116.28,
+    "Pass": 168,
+    "Fail": 8,
+    "Total": 207
+  }
+}
